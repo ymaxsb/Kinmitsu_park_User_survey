@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>芦屋市 公光公園の調査</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="script.js" defer></script>
+</head>
+<body>
+  <h1>🌿 どんな公園がいい？ 🌿</h1>
+
+  <form id="commentForm" class="space-y-2">
+    <!-- <input type="text" id="name" placeholder="お名前" required> -->
+
+    <textarea id="comment" maxlength="200" placeholder="コメントをここに入力（最大200文字）" required></textarea>
+
+    <br>
+
+    <select id="age" required>
+      <option value="">年齢を選択</option>
+      <option value="10代以下">10代以下</option>
+      <option value="20代">20代</option>
+      <option value="30代">30代</option>
+      <option value="40代">40代</option>
+      <option value="50代">50代</option>
+      <option value="60代以上">60代以上</option>
+    </select>
+
+    <select id="gender" required>
+      <option value="">性別を選択</option>
+      <option value="男性">男性</option>
+      <option value="女性">女性</option>
+      <option value="その他">その他</option>
+    </select>
+
+    <br>
+
+    <button type="submit">送信</button>
+  </form>
+
+
+  <section class="comment-section">
+    <h2>みんなのコメント</h2>
+    クリックすると全文が見れます<br>
+    <div id="leaves-container"></div>
+  </section>
+</body>
+</html>
